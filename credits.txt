@@ -1,0 +1,20 @@
+小篆工坊
+本应用的原创程序及界面采用《小篆工坊专有软件使用许可协议》，全文见同目录 LICENSE。
+第三方字体、字典数据及依赖库保留各自的许可。
+
+崇羲篆體
+© 2022 中央研究院 Academia Sinica
+https://xiaoxue.iis.sinica.edu.tw/chongxi/download.htm
+CC BY-ND 3.0 TW 或后续版本
+https://xiaoxue.iis.sinica.edu.tw/chongxi/copyright.htm
+
+《重編國語辭典修訂本》
+原著者：教育部國語推行委員會
+著作权归教育部所有，数据由 g0v 整理。
+https://github.com/g0v/moedict-data
+CC BY-ND 3.0 TW
+https://creativecommons.org/licenses/by-nd/3.0/tw/
+
+印谱五体
+基于 Kaiyuan Small Seal Font 的衍生设计。SIL Open Font License 1.1
+详见 fonts/README.txt、fonts/OFL.txt、fonts/UNICODE.txt 和 fonts/OpenCC-LICENSE.txt。
