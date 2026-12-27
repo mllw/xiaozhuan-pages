@@ -6,6 +6,8 @@
 
 项目和练习记录保存在当前浏览器中。更换设备或清除浏览器数据前，请先在「项目」中导出备份。
 
+[常用汉字小篆字典](https://mllw.github.io/xiaozhuan-pages/zi/) 支持按简体、繁体或拼音查字，从米字格范字直接进入描红练习。
+
 ## 使用指南
 
 - [小篆字典与读音查询](https://mllw.github.io/xiaozhuan-pages/dictionary.html)

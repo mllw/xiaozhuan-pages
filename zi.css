@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{background:#f8f5ed;color:#352c23;font:16px/1.8 "PingFang SC","Microsoft YaHei",sans-serif;margin:0 auto;padding:0 5%;max-width:960px}
+header,footer{padding:22px 0;color:#746459;font-size:14px}
+header{display:flex;align-items:baseline;gap:18px;border-bottom:1px solid #ded3c2}
+header a:first-child{font:bold 22px serif;letter-spacing:2px;margin-right:auto}
+footer{border-top:1px solid #ded3c2;margin:36px 0}
+a{color:#9e3626;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+h1,h2,h3{font-family:"Songti SC",STSong,serif;line-height:1.4}
+h1{font-size:clamp(25px,4vw,36px);margin:32px 0 10px}
+h2{font-size:22px;margin:32px 0 16px}
+h3{font-size:21px;color:#993421;margin:0}
+article{display:flex;gap:7%;align-items:center;padding:36px 0 22px;border-bottom:1px solid #ded3c2}
+.specimen{width:40%;max-width:320px;text-align:center;font:15px serif;color:#816653;letter-spacing:3px}
+.grid{display:block;width:100%;background:#fffaf0;border:1px solid #b0614d;outline:1px solid #d79c86;outline-offset:4px}
+.intro{flex:1}
+.intro h1{margin:0}
+.intro p{margin:6px 0}
+.tone{font:24px/1.5 Georgia,serif;color:#9e3626}
+small{display:block;font-size:14px;color:#756452}
+.write{display:inline-block;background:#a33425;color:white;border-radius:6px;padding:9px 18px;margin:20px 14px 0 0}
+ol{padding-left:1.5em;margin:8px 0 24px}
+li{margin:8px 0}
+b{font-size:13px;color:#a33425;border:1px solid #ddbdab;padding:1px 5px;border-radius:3px;margin-right:8px}
+input{font:inherit;padding:10px 14px;width:100%;border:1px solid #c8b59e;border-radius:6px;background:#fffdf7}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:9px}
+.tiles a{background:#fffcf6;color:#382b20;border:1px solid #e1d7c8;border-radius:5px;text-align:center;font:24px/2.2 serif}
+.tiles a:hover,.tiles a:focus-visible{color:#a33425;border-color:#a33425;text-decoration:none}
+@media(max-width:620px){article{flex-direction:column;text-align:center}.specimen{width:66%}header{gap:10px;font-size:13px}header a:first-child{font-size:18px}.intro h1{margin-top:6px}}
