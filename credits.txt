@@ -31,3 +31,7 @@ Zhi Mang Xing（行书） https://fontsource.org/fonts/zhi-mang-xing · fonts/st
 Liu Jian Mao Cao（草书） https://fontsource.org/fonts/liu-jian-mao-cao · fonts/styles/Cao-OFL.txt
 Noto Serif SC（宋体） https://fontsource.org/fonts/noto-serif-sc · fonts/styles/Song-OFL.txt
 Noto Sans SC（黑体） https://fontsource.org/fonts/noto-sans-sc · fonts/styles/Hei-OFL.txt
+
+视频封装 Mediabunny 1.66.8 · Mozilla Public License 2.0
+源代码 https://www.npmjs.com/package/mediabunny/v/1.66.8
+许可 https://www.mozilla.org/MPL/2.0/
