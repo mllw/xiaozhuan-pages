@@ -18,3 +18,9 @@ https://creativecommons.org/licenses/by-nd/3.0/tw/
 印谱五体
 基于 Kaiyuan Small Seal Font 的衍生设计。SIL Open Font License 1.1
 详见 fonts/README.txt、fonts/OFL.txt、fonts/UNICODE.txt 和 fonts/OpenCC-LICENSE.txt。
+
+汉字笔顺数据 Hanzi Writer Data 2.0.1 · Make Me a Hanzi
+https://github.com/chanind/hanzi-writer-data
+https://github.com/skishore/makemeahanzi
+Copyright (C) 1999 Arphic Technology Co., Ltd.
+原始数据文件按 Unicode 码位重命名，许可全文见 strokes/ARPHICPL.TXT。
