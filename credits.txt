@@ -1,5 +1,5 @@
-字帖工坊
-本应用的原创程序及界面采用《字帖工坊专有软件使用许可协议》，全文见同目录 LICENSE。
+小篆工坊
+本应用的原创程序及界面采用《小篆工坊专有软件使用许可协议》，全文见同目录 LICENSE。
 第三方字体、字典数据及依赖库保留各自的许可。
 
 崇羲篆體
@@ -24,13 +24,6 @@ https://github.com/chanind/hanzi-writer-data
 https://github.com/skishore/makemeahanzi
 Copyright (C) 1999 Arphic Technology Co., Ltd.
 原始数据文件按 Unicode 码位重命名，许可全文见 strokes/ARPHICPL.TXT。
-
-字帖字体 · Fontsource 6.0.0 · SIL Open Font License 1.1
-Ma Shan Zheng（楷书） https://fontsource.org/fonts/ma-shan-zheng · fonts/styles/Kai-OFL.txt
-Zhi Mang Xing（行书） https://fontsource.org/fonts/zhi-mang-xing · fonts/styles/Xing-OFL.txt
-Liu Jian Mao Cao（草书） https://fontsource.org/fonts/liu-jian-mao-cao · fonts/styles/Cao-OFL.txt
-Noto Serif SC（宋体） https://fontsource.org/fonts/noto-serif-sc · fonts/styles/Song-OFL.txt
-Noto Sans SC（黑体） https://fontsource.org/fonts/noto-sans-sc · fonts/styles/Hei-OFL.txt
 
 视频封装 Mediabunny 1.66.8 · Mozilla Public License 2.0
 源代码 https://www.npmjs.com/package/mediabunny/v/1.66.8
